@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F5F0E6;
+  --foreground: #2D2A26;
+  --cream: #F5F0E6;
+  --teal: #7DBBB9;
+  --blue: #5B8FA8;
+  --blush: #E8A89C;
+  --charcoal: #2D2A26;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-cream: var(--cream);
+  --color-teal: var(--teal);
+  --color-blue: var(--blue);
+  --color-blush: var(--blush);
+  --color-charcoal: var(--charcoal);
+  --font-serif: 'Fraunces', ui-serif, Georgia, serif;
+  --font-sans: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
